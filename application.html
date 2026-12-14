@@ -1,0 +1,36 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Vacancy Form</title>
+    <script src="ApplicationForm.js"></script>
+    <link rel="stylesheet" href="StyleSheet1.css" />
+</head>
+<body>
+    <h1>Vacancy Application Form</h1>
+    <form name="VacancyApplicationForm"
+          onsubmit="return ValidateVacancyForm()" novalidate>
+        <label for="fname">First Name</label>
+        <input id="fname" name="fname" />
+        <span id="fNameError" style="color:red;"></span><br />
+
+        <label for="sname">Last Name</label>
+        <input id="sname" name="sname" />
+        <span id="sNameError" style="color:red"></span><br />
+
+        <p>Are you a UK resident?</p>
+        <input type="radio" id="ukResidentYes" name="ukResident" value="yes" />
+        <label for="ukResidentYes">Yes</label>
+        <input type="radio" id="ukResidentNo" name="ukResident" value="no" />
+        <label for="ukResidentNo">No</label>
+        <span id="ukResidentError" style="color:red"></span><br />
+
+        <label for="telNo">Telephone</label>
+        <input type="tel" id="telNo" name="telNo" />
+        <span id="telNoError" style="color:red"></span><br />
+
+        <button type="submit">Apply Now</button>
+    </form>
+</body>
+</html>
